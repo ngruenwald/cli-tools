@@ -2,8 +2,8 @@ name = "kraken"
 description = "A GitKraken-style git graph in the terminal."
 homepage = "https://github.com/EliTheSurfer/kraken"
 alternatives = [ ]
-version = "0.2.0"
-updated = "2026-11-08"
+version = "0.4.1"
+updated = "2026-12-05"
 package-url = "https://github.com/EliTheSurfer/kraken/releases/download/v{{version}}/kraken-x86_64-unknown-linux-gnu.tar.gz"
 
 [extract]

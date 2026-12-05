@@ -2,8 +2,8 @@ name = "lazygit"
 description = "simple terminal UI for git commands"
 homepage = "https://github.com/jesseduffield/lazygit"
 alternatives = []
-version = "0.66.3"
-updated = "2026-11-08"
+version = "0.67.0"
+updated = "2026-12-05"
 package-url = "https://github.com/jesseduffield/lazygit/releases/download/v{{version}}/lazygit_{{version}}_Linux_x86_64.tar.gz"
 
 [extract]
