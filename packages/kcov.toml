@@ -2,11 +2,11 @@ name = "kcov"
 description = "Code coverage tool for compiled programs, Python and Bash which uses debugging information to collect and report data without special compilation options"
 homepage = "https://github.com/SimonKagstrom/kcov"
 alternatives = []
-version = "43"
-updated = "2024-07-23"
+version = "44"
+updated = "2026-12-14"
 package-url = ""
 query-url = "https://github.com/SimonKagstrom/kcov/archive/refs/tags/v{{version}}.tar.gz"
-version-pattern = "v\\d+"
+version-pattern = "^v\\d+$"
 
 [extract]
 strip = 0

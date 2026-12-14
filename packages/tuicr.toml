@@ -2,8 +2,8 @@ name = "tuicr"
 description = "a code review TUI with vim keybindings"
 homepage = "https://tuicr.dev"
 alternatives = [ ]
-version = "0.30.0"
-updated = "2026-11-23"
+version = "0.31.0"
+updated = "2026-12-14"
 package-url = "https://github.com/agavra/tuicr/releases/download/v{{version}}/tuicr-{{version}}-x86_64-unknown-linux-musl.tar.gz"
 
 [extract]
