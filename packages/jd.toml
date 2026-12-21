@@ -2,8 +2,8 @@ name = "jd"
 description = "JSON diff and patch"
 homepage = "https://github.com/josephburnett/jd"
 alternatives = []
-version = "2.5.0"
-updated = "2026-02-23"
+version = "2.5.1"
+updated = "2026-12-21"
 package-url = "https://github.com/josephburnett/jd/releases/download/v{{version}}/jd-amd64-linux"
 
 [extract]
